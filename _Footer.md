@@ -3,7 +3,7 @@ Copyright (c) 2022 Flamingops | <a href="https://github.com/blyndusk/flamingops/
 </p>
 <p align="center">
 <img  src="https://github.com/blyndusk/flamingops/blob/main/assets/flamingo_v2.png?raw=true"
-      width="100"
+      width="50"
       alt="Flamingops logo"
     />
 </p>
