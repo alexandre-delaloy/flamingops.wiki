@@ -26,3 +26,7 @@ See [pull_request_template.md](../tree/main/.github/pull_request_template.md) fo
 The labels preset is located at [.github/settings.yml](../tree/main/.github/settings.yml).
 
 You can **add, edit or remove** them. To automatically update these labels, you need to **install** the ["Settings" GitHub app](https://github.com/apps/settings), which will **syncs repository settings defined in the file above to your repository**.
+
+## Code Owners
+
+Each lead developer (Back / Front / Ops) is automatically reviewer of PRs due to scoped files modification.
