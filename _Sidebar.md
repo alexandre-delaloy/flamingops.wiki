@@ -1,1 +1,6 @@
-sidebar
+* [Home](https://github.com/blyndusk/flamingops/wiki/Home)
+* [Folder Structure](https://github.com/blyndusk/flamingops/wiki/folder_structure)
+* [Project Setup](https://github.com/blyndusk/flamingops/wiki/project_setup)
+* [Contributing](https://github.com/blyndusk/flamingops/wiki/contributing)
+* [CI/CD, release and container registry](https://github.com/blyndusk/flamingops/wiki/CI_CD)
+* [Conventions](https://github.com/blyndusk/flamingops/wiki/conventions)
