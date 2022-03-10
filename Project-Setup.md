@@ -6,7 +6,7 @@ All the images use the **same network**, more informations at [docker-compose.ym
 
 | CONTAINER | PORT        | IMAGE                                                                    |
 | :-------- | :---------- | :----------------------------------------------------------------------- |
-| GOLANG    | `3333:3333` | [build/pakage/sample-api/Dockerfile](../blob/main/build/pakage/sample-api/Dockerfile) |
+| GOLANG    | `3333:3333` | [build/package/sample-api/Dockerfile](../blob/main/build/package/sample-api/Dockerfile) |
 | ADMINER   | `3334:8080` | [build/package/adminer/Dockerfile](../blob/main/build/package/adminer/Dockerfile)     |
 | POSTGRES  | `5432:5432` | [postgres:latest](https://hub.docker.com/_/postgres)                     |
 
