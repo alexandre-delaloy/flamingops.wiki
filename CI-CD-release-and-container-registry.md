@@ -39,7 +39,7 @@ LABEL org.opencontainers.image.source = "https://github.com/<username>/<reposito
 
 [![RELEASE](https://github.com/blyndusk/flamingops/actions/workflows/md.release.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/md.release.yml)
 
-The **release** workflow is located at [.github/workflows/md.release.yml](.github/workflows/md.release.yml). It's triggered **manually by user input** at: [Actions > RELEASE](https://github.com/blyndusk/flamingops/actions/workflows/md.release.yml).
+The **release** workflow is located at [.github/workflows/md.release.yml](https://github.com/blyndusk/flamingops/blob/main/.github/workflows/md.release.yml). It's triggered **manually by user input** at: [Actions > RELEASE](https://github.com/blyndusk/flamingops/actions/workflows/md.release.yml).
 
 > IMPORTANT: you need to set the **image tag** in the action input, for the action to be able to push the docker image and create a release **with a specific version**. The image tag is a [SemVer](https://en.wikipedia.org/wiki/Software_versioning) tag, e.g. `1.0.2`.
 
