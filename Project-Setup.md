@@ -1,5 +1,3 @@
-# Project setup
-
 The project use **Docker** and **Docker Compose** to build and run local and distant images in our workspace.
 
 ## Stack
