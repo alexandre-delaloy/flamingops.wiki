@@ -9,7 +9,7 @@ And finally, a simple **RESTful API**, using [Golang](https://golang.org/), [Pos
 [![GO](https://github.com/blyndusk/flamingops/actions/workflows/ci.api.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.api.yml)
 [![GO](https://github.com/blyndusk/flamingops/actions/workflows/ci.ui.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.ui.yml)
 
-The **CI** workflow is located at [.github/workflows/](https://github.com/blyndusk/flamingops/tree/main/.github/workflows/). It's triggered a **each push** on **all branches**.
+The **CI** workflow is located at [.github/workflows/ci.*.yml](https://github.com/blyndusk/flamingops/tree/main/.github/workflows/). It's triggered a **each push** on **all branches**.
 
 It consist of:
 
@@ -23,7 +23,7 @@ It consist of:
 [![DOCKER](https://github.com/blyndusk/flamingops/actions/workflows/cd.api.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/cd.api.yml)
 [![DOCKER](https://github.com/blyndusk/flamingops/actions/workflows/cd.ui.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/cd.ui.yml)
 
-The **CD** workflow is located at [.github/workflows/](https://github.com/blyndusk/flamingops/blob/tree/.github/workflows/). It's triggered a **each push** on **`main` branch**.
+The **CD** workflow is located at [.github/workflows/cd.*.yml](https://github.com/blyndusk/flamingops/blob/tree/.github/workflows/). It's triggered a **each push** on **`main` branch**.
 
 It consist of:
 
