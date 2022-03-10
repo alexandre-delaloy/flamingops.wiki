@@ -15,3 +15,4 @@
     * [Issue template](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#issue-template)
     * [Pull request template](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#pull-request-template)
     * [Custom issues labels preset](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#custom-issues-labels-preset)
+    * [Code owners](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#code-owners)
