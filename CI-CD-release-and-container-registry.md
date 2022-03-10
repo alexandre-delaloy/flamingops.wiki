@@ -5,11 +5,11 @@ But also **CI/CD** and **release** using [GitHub Actions](https://github.com/fea
 And finally, a simple **RESTful API**, using [Golang](https://golang.org/), [Postgres](https://www.postgresql.org/) and [Adminer](https://www.adminer.org/), build with [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/), using a [Makefile](<https://en.wikipedia.org/wiki/Make_(software)>).
 
 ## CI
-[![GO](https://github.com/blyndusk/flamingops/actions/workflows/ci.go.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.go.yml)
-[![GO](https://github.com/blyndusk/flamingops/actions/workflows/ci.api.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.api.yml)
-[![GO](https://github.com/blyndusk/flamingops/actions/workflows/ci.ui.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.ui.yml)
+[![GO](../actions/workflows/ci.go.yml/badge.svg)](../actions/workflows/ci.go.yml)
+[![GO](../actions/workflows/ci.api.yml/badge.svg)](../actions/workflows/ci.api.yml)
+[![GO](../actions/workflows/ci.ui.yml/badge.svg)](../actions/workflows/ci.ui.yml)
 
-The **CI** workflow is located at [.github/workflows/ci.*.yml](https://github.com/blyndusk/flamingops/tree/main/.github/workflows/). It's triggered a **each push** on **all branches**.
+The **CI** workflow is located at [.github/workflows/ci.*.yml](../tree/main/.github/workflows/). It's triggered a **each push** on **all branches**.
 
 It consist of:
 
@@ -20,15 +20,15 @@ It consist of:
 
 ## CD
 
-[![DOCKER](https://github.com/blyndusk/flamingops/actions/workflows/cd.api.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/cd.api.yml)
-[![DOCKER](https://github.com/blyndusk/flamingops/actions/workflows/cd.ui.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/cd.ui.yml)
+[![DOCKER](../actions/workflows/cd.api.yml/badge.svg)](../actions/workflows/cd.api.yml)
+[![DOCKER](../actions/workflows/cd.ui.yml/badge.svg)](../actions/workflows/cd.ui.yml)
 
-The **CD** workflow is located at [.github/workflows/cd.*.yml](https://github.com/blyndusk/flamingops/blob/tree/.github/workflows/). It's triggered a **each push** on **`main` branch**.
+The **CD** workflow is located at [.github/workflows/cd.*.yml](../blob/main/.github/workflows/). It's triggered a **each push** on **`main` branch**.
 
 It consist of:
 
 - **login** into the GitHub container registry (ghcr.io)
-- **build and push** the Golang api using the **production Dockerfile** located at [build/pakage/sample-api/Dockerfile](https://github.com/blyndusk/flamingops/build/pakage/sample-api/Dockerfile)
+- **build and push** the Golang api using the **production Dockerfile** located at [build/package/sample-api/Dockerfile](../build/pakage/sample-api/Dockerfile)
 
 After that, you can check the **pushed container** at: `https://github.com/<username>?tab=packages&repo_name=<repository-name>`
 
@@ -40,9 +40,9 @@ LABEL org.opencontainers.image.source = "https://github.com/<username>/<reposito
 
 ## Release
 
-[![RELEASE](https://github.com/blyndusk/flamingops/actions/workflows/md.release.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/md.release.yml)
+[![RELEASE](../actions/workflows/md.release.yml/badge.svg)](../actions/workflows/md.release.yml)
 
-The **release** workflow is located at [.github/workflows/md.release.yml](https://github.com/blyndusk/flamingops/blob/main/.github/workflows/md.release.yml). It's triggered **manually by user input** at: [Actions > RELEASE](https://github.com/blyndusk/flamingops/actions/workflows/md.release.yml).
+The **release** workflow is located at [.github/workflows/md.release.yml](../blob/main/.github/workflows/md.release.yml). It's triggered **manually by user input** at: [Actions > RELEASE](../actions/workflows/md.release.yml).
 
 > IMPORTANT: you need to set the **image tag** in the action input, for the action to be able to push the docker image and create a release **with a specific version**. The image tag is a [SemVer](https://en.wikipedia.org/wiki/Software_versioning) tag, e.g. `1.0.2`.
 
@@ -56,6 +56,6 @@ After that, you can check the release at `https://github.com/<username>/<reposit
 
 ## Labeler
 
-[![LABELER](https://github.com/blyndusk/flamingops/actions/workflows/ci.labeler.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.labeler.yml)
+[![LABELER](../actions/workflows/ci.labeler.yml/badge.svg)](../actions/workflows/ci.labeler.yml)
 
 The **labeler** workflow consists in **assigning specific labels** on **pull requests** according to the files that have been modified in the **commits attached to this pull request**.
