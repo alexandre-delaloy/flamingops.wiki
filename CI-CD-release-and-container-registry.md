@@ -28,7 +28,7 @@ The **CD** workflow is located at [.github/workflows/cd.*.yml](../blob/main/.git
 It consist of:
 
 - **login** into the GitHub container registry (ghcr.io)
-- **build and push** the Golang api using the **production Dockerfile** located at [build/package/sample-api/Dockerfile](../build/package/sample-api/Dockerfile)
+- **build and push** the Golang api using the **production Dockerfile** located at [build/package/sample-api/Dockerfile](../tree/main/build/package/sample-api/Dockerfile)
 
 After that, you can check the **pushed container** at: `https://github.com/<username>?tab=packages&repo_name=<repository-name>`
 
