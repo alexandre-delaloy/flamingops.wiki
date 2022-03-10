@@ -5,38 +5,34 @@ But also **CI/CD** and **release** using [GitHub Actions](https://github.com/fea
 And finally, a simple **RESTful API**, using [Golang](https://golang.org/), [Postgres](https://www.postgresql.org/) and [Adminer](https://www.adminer.org/), build with [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/), using a [Makefile](<https://en.wikipedia.org/wiki/Make_(software)>).
 
 ## CI
-[![GO](../actions/workflows/ci.go.yml/badge.svg)](../actions/workflows/ci.go.yml)
-[![GO](../actions/workflows/ci.api.yml/badge.svg)](../actions/workflows/ci.api.yml)
-[![GO](../actions/workflows/ci.ui.yml/badge.svg)](../actions/workflows/ci.ui.yml)
+
+[![[CI] API](../actions/workflows/ci.api.yml/badge.svg)](../actions/workflows/ci.api.yml)
+
+[![[CI] UI](../actions/workflows/ci.ui.yml/badge.svg)](../actions/workflows/ci.ui.yml)
 
 The **CI** workflow is located at [.github/workflows/ci.*.yml](../tree/main/.github/workflows/). It's triggered a **each push** on **all branches**.
 
 It consist of:
 
-- **install Golang** on the VM
+- **install Language** on the VM
 - get the dependancies **using the cache of other Actions run**
 - **lint the files** to check for syntax errors
 - **build** the application
 
 ## CD
 
-[![DOCKER](../actions/workflows/cd.api.yml/badge.svg)](../actions/workflows/cd.api.yml)
-[![DOCKER](../actions/workflows/cd.ui.yml/badge.svg)](../actions/workflows/cd.ui.yml)
+[![[CD] API](../actions/workflows/cd.api.yml/badge.svg)](../actions/workflows/cd.api.yml)
+
+[![[CD] UI](../actions/workflows/cd.ui.yml/badge.svg)](../actions/workflows/cd.ui.yml)
 
 The **CD** workflow is located at [.github/workflows/cd.*.yml](../blob/main/.github/workflows/). It's triggered a **each push** on **`main` branch**.
 
 It consist of:
 
 - **login** into the GitHub container registry (ghcr.io)
-- **build and push** the Golang api using the **production Dockerfile** located at [build/package/sample-api/Dockerfile](../tree/main/build/package/sample-api/Dockerfile)
+- **build and push** the Golang api using the **production Dockerfile** located at [build/package/](../tree/main/build/package)
 
 After that, you can check the **pushed container** at: `https://github.com/<username>?tab=packages&repo_name=<repository-name>`
-
-> IMPORTANT: you need to **update the production Dockerfile** with your **username** AND **_repository name_**. Otherwise, there will be errors at push:
-
-```bash
-LABEL org.opencontainers.image.source = "https://github.com/<username>/<repository-name>"
-```
 
 ## Release
 
