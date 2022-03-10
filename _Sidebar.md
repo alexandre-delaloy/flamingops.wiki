@@ -4,3 +4,4 @@
 * [Contributing](https://github.com/blyndusk/flamingops/wiki/Contributing)
 * [CI/CD, release and container registry](https://github.com/blyndusk/flamingops/wiki/CI-CD-release-and-container-registry)
 * [Conventions](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels)
+    * [Pull request template](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#pull-request-template)
