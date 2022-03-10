@@ -1,5 +1,3 @@
-# Folder structure
-
 The structure of this project follows [these conventions](https://github.com/golang-standards/project-layout).
 
 - `/.github`: Conventions, template, labels, ci, cd, settings
