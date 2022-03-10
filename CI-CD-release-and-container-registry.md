@@ -6,6 +6,8 @@ And finally, a simple **RESTful API**, using [Golang](https://golang.org/), [Pos
 
 ## CI
 [![GO](https://github.com/blyndusk/flamingops/actions/workflows/ci.go.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.go.yml)
+[![GO](https://github.com/blyndusk/flamingops/actions/workflows/ci.api.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.api.yml)
+[![GO](https://github.com/blyndusk/flamingops/actions/workflows/ci.ui.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.ui.yml)
 
 The **CI** workflow is located at [.github/workflows/](https://github.com/blyndusk/flamingops/tree/main/.github/workflows/). It's triggered a **each push** on **all branches**.
 
