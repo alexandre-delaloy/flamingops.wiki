@@ -1,6 +1,8 @@
 * [Home](https://github.com/blyndusk/flamingops/wiki/Home)
 * [Folder structure](https://github.com/blyndusk/flamingops/wiki/Folder-structure)
 * [Project Setup](https://github.com/blyndusk/flamingops/wiki/Project-Setup)
+    * [Stack](https://github.com/blyndusk/flamingops/wiki/Project-Setup#Stack)
+    * [Makefile](https://github.com/blyndusk/flamingops/wiki/Project-Setup#Makefile)
 * [Contributing](https://github.com/blyndusk/flamingops/wiki/Contributing)
 * [CI/CD, release and container registry](https://github.com/blyndusk/flamingops/wiki/CI-CD-release-and-container-registry)
     * [CI](https://github.com/blyndusk/flamingops/wiki/CI-CD-release-and-container-registry#ci)
