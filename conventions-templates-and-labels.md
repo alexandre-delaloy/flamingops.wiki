@@ -3,7 +3,7 @@
 tag(scope): #issue_id - message
 ```
 
-See [COMMIT_CONVENTIONS.md](../../blob/main/assets/docs/COMMIT_CONVENTIONS.md) for more informations.
+See [COMMIT_CONVENTIONS.md](../blob/main/assets/docs/COMMIT_CONVENTIONS.md) for more informations.
 
 ## Branch naming convention
 
@@ -11,18 +11,18 @@ See [COMMIT_CONVENTIONS.md](../../blob/main/assets/docs/COMMIT_CONVENTIONS.md) f
 type_scope-of-the-work
 ```
 
-See [BRANCH_NAMING_CONVENTIONS.md](../../blob/main/assets/docs/BRANCH_NAMING_CONVENTIONS.md) for more informations.
+See [BRANCH_NAMING_CONVENTIONS.md](../blob/main/assets/docs/BRANCH_NAMING_CONVENTIONS.md) for more informations.
 
 ## Issue template
 
-See [user-story.md](../../blob/main/.github/ISSUE_TEMPLATE/user-story.md) for more informations.
+See [user-story.md](../blob/main/.github/ISSUE_TEMPLATE/user-story.md) for more informations.
 
 ## Pull request template
 
-See [pull_request_template.md](../../blob/main/.github/pull_request_template.md) for more informations.
+See [pull_request_template.md](../blob/main/.github/pull_request_template.md) for more informations.
 
 ## Custom issues labels preset
 
-The labels preset is located at [.github/settings.yml](../../blob/main/.github/settings.yml).
+The labels preset is located at [.github/settings.yml](../blob/main/.github/settings.yml).
 
 You can **add, edit or remove** them. To automatically update these labels, you need to **install** the ["Settings" GitHub app](https://github.com/apps/settings), which will **syncs repository settings defined in the file above to your repository**.
