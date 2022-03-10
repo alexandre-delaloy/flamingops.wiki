@@ -4,4 +4,8 @@
 * [Contributing](https://github.com/blyndusk/flamingops/wiki/Contributing)
 * [CI/CD, release and container registry](https://github.com/blyndusk/flamingops/wiki/CI-CD-release-and-container-registry)
 * [Conventions](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels)
+    * [Commit conventions](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#commit-conventions)
+    * [Branch naming convention](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#branch-naming-convention)
+    * [Issue template](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#issue-template)
     * [Pull request template](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#pull-request-template)
+    * [Custom issues labels preset](https://github.com/blyndusk/flamingops/wiki/conventions-templates-and-labels#custom-issues-labels-preset)
