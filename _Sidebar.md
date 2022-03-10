@@ -2,5 +2,5 @@
 * [Folder Structure](https://github.com/blyndusk/flamingops/wiki/Folder-structure)
 * [Project Setup](https://github.com/blyndusk/flamingops/wiki/Project-Setup)
 * [Contributing](https://github.com/blyndusk/flamingops/wiki/Contributing)
-* [CI/CD, release and container registry](https://github.com/blyndusk/flamingops/wiki/CI-CD)
+* [CI/CD, release and container registry](https://github.com/blyndusk/flamingops/wiki/CI-CD-release-and-)
 * [Conventions](https://github.com/blyndusk/flamingops/wiki/Conventions)
