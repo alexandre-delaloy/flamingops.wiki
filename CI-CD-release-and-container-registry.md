@@ -18,7 +18,8 @@ It consist of:
 
 ## CD
 
-[![DOCKER](https://github.com/blyndusk/flamingops/actions/workflows/cd.docker.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/cd.docker.yml)
+[![DOCKER](https://github.com/blyndusk/flamingops/actions/workflows/cd.api.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/cd.api.yml)
+[![DOCKER](https://github.com/blyndusk/flamingops/actions/workflows/cd.ui.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/cd.ui.yml)
 
 The **CD** workflow is located at [.github/workflows/](https://github.com/blyndusk/flamingops/blob/tree/.github/workflows/). It's triggered a **each push** on **`main` branch**.
 
