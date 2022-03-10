@@ -1,5 +1,3 @@
-# Conventions, templates and labels
-
 ## Commit conventions
 ```
 tag(scope): #issue_id - message
