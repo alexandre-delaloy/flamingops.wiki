@@ -7,7 +7,7 @@ And finally, a simple **RESTful API**, using [Golang](https://golang.org/), [Pos
 ## CI
 [![GO](https://github.com/blyndusk/flamingops/actions/workflows/ci.go.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/ci.go.yml)
 
-The **CI** workflow is located at [https://github.com/blyndusk/flamingops/blob/main/.github/workflows/ci.go.yml](https://github.com/blyndusk/flamingops/.github/workflows/ci.go.yml). It's triggered a **each push** on **all branches**.
+The **CI** workflow is located at [.github/workflows/ci.go.yml](https://github.com/blyndusk/flamingops/blob/main/.github/workflows/ci.go.yml). It's triggered a **each push** on **all branches**.
 
 It consist of:
 
@@ -20,7 +20,7 @@ It consist of:
 
 [![DOCKER](https://github.com/blyndusk/flamingops/actions/workflows/cd.docker.yml/badge.svg)](https://github.com/blyndusk/flamingops/actions/workflows/cd.docker.yml)
 
-The **CD** workflow is located at [https://github.com/blyndusk/flamingops/blob/main/.github/workflows/cd.docker.yml](https://github.com/blyndusk/flamingops/.github/workflows/cd.docker.yml). It's triggered a **each push** on **`main` branch**.
+The **CD** workflow is located at [.github/workflows/cd.docker.yml](https://github.com/blyndusk/flamingops/blob/main/.github/workflows/cd.docker.yml). It's triggered a **each push** on **`main` branch**.
 
 It consist of:
 
