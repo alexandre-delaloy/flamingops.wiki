@@ -13,7 +13,7 @@ It consist of:
 
 - **install Golang** on the VM
 - get the dependancies **using the cache of other Actions run**
-- **lint the files** to check or syntax errors
+- **lint the files** to check for syntax errors
 - **build** the application
 
 ## CD
